@@ -1,7 +1,8 @@
-# Pokedex App
-[![Visit My Website](https://img.shields.io/badge/Visit%20My-Website-blue?style=for-the-badge&logo=arrow-right&logoColor=white)](https://lazyjinchuriki.github.io/pokedex/)
+# PokedexHub  
+[![Visit My Website](https://img.shields.io/badge/Visit%20My-PokeDexHub-blue?style=for-the-badge&logo=pokemon&logoColor=white)](https://deepakerati.github.io/PokeDexHub/)
 
-Pokedex is a web application that serves as a comprehensive guide to Pokemon. It allows users to search for information on different Pokemon species, including their characteristics, abilities, types, and evolutions. The website is built using basic HTML, CSS, and vanilla JavaScript, and it utilizes the PokeAPI to fetch data on Pokemon.
+
+PokeDexHub is a dynamic Pokémon information platform designed to help users explore detailed data about every Pokémon character. Users can search and view stats such as types, abilities, base attributes, moves, strengths, and evolution chains. The application is built using HTML, CSS, and JavaScript, with real-time data powered by the PokéAPI. It features an intuitive and responsive UI, enabling smooth navigation and a seamless search experience. PokeDexHub serves as an interactive digital Pokédex for Pokémon fans and battle strategists.
 
 ## Tech Stacks
 
@@ -9,7 +10,7 @@ Pokedex is a web application that serves as a comprehensive guide to Pokemon. It
 
 ## Features
 
-Pokedex offers the following features:
+PokedexHub offers the following features:
 
 - Search for Pokemon by name or Pokedex number
 - Get detailed information about a specific Pokemon, including its types, abilities, stats, and evolutions
@@ -23,7 +24,7 @@ Pokedex offers the following features:
 
 To install Pokedex, follow these steps:
 
-1. Download the source code from the repository: https://github.com/lazyjinchuriki/pokedex
+1. Download the source code from the repository: https://github.com/DeepakErothi1826/PokedexHub
 2. Extract the files from the downloaded ZIP archive.
 3. Open the `index.html` file in your web browser.
 
@@ -60,19 +61,12 @@ Contributions to Pokedex are always welcome. If you find any bugs or issues, ple
 
 ## Contact
 
-If you have any questions or concerns, you can contact the author of this project at [rahulkhushalani@proton.me](mailto:rahulkhushalani@proton.me).
+If you have any questions or concerns, you can contact the author of this project at [deepakerothi7@gmail.com](mailto:deepakerothi7@gmail.com).
 
-### Donations
-
-If you found Gallery useful, consider buying me a coffee!
-
-<a href="https://www.buymeacoffee.com/lazyjinchuriki">
-  <img src="https://www.buymeacoffee.com/assets/img/guidelines/download-assets-sm-1.svg" width="150" height="50">
-</a>
 
 ## Social
 
 If you're not coding right now, check out my socials:
 
-[![Instagram](https://img.shields.io/badge/Instagram-%40amundaneguy-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/amundaneguy/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rahul%20Khushalani-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-khushalani-77ab21201/)
+[![Instagram](https://img.shields.io/badge/Instagram-%40deepak_1826-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_deepak_1826/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Deepak%20Erothi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepakerothi/)
